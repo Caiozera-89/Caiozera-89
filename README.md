@@ -42,5 +42,5 @@ ERP Sankhya · Relatórios Jasper/iReport · Redes MikroTik e UniFi · Integraç
 
 ### 📫 Contato
 
-[![Site](https://img.shields.io/badge/oproximo.com.br-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://oproximo.com.br/)
+[![Site](https://img.shields.io/badge/oproximo.com.br-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://oproximo.com.br/)
 [![Email](https://img.shields.io/badge/caio.alves.lopes89@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:caio.alves.lopes89@gmail.com)
